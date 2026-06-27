@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# secrets — never commit
+.env
+.env.*
+!.env.example
+
+# personal conversation logs — stay local, never published
+saves/
+
+# os junk
+.DS_Store
+*.log
